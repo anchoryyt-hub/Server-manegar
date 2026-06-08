@@ -1,0 +1,7 @@
+# ServerLagFixer Config
+
+# How often to auto-fix lag (in seconds)
+auto-fix-interval: 60
+
+# Show auto fix message in console?
+log-auto-fix: true
